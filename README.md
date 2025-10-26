@@ -42,5 +42,6 @@ The analysis uncovered key churn drivers and provided targeted strategies to imp
 
 ## 👤 Author
 *Vedant P. Darevkar*  
+darvekarvedantgmail.com
 📅 October 2025  
 🔗 [GitHub Repository](https://github.com/justvedanttt/Customer-Churn-Analysis.git)
